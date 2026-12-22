@@ -1,0 +1,18 @@
+**/.terraform/
+
+# File
+.terraform.lock.hcl
+*.tfstate.*
+
+# Filal
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# File log & plan
+*.tfplan
+crash.log
+crash.*.log
